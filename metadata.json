@@ -1,0 +1,6 @@
+{
+  "name": "Tarini Beauty Parlour",
+  "description": "Book hair, facial, bridal makeup, party makeup, beauty treatments, and mehndi at Tarini Beauty Parlour. Open daily 10 AM to 6 PM with instant WhatsApp booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
